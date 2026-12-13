@@ -10,4 +10,6 @@ def print_session_type(occurence: int, teaching: bool, leade:str) -> None:
     Returns:
     None: This function only prints the session type or an error message.
     """
+
+    
     print()
